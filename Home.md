@@ -1,3 +1,3 @@
 Welcome to the storage wiki!
 
-* [[Installing Storage on a VPS|vps-install]]
+* [[Installing Storage on a VPS|Installing-Storage-on-a-VPS]]
