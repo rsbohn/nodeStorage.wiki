@@ -1,0 +1,1 @@
+If someone wants to host multiple apps on a single VPS then they may not want to rely on global environment variables in order to configure their apps.
