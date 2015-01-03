@@ -1,5 +1,9 @@
 by Andrew Shell on Dec 21, 2014
 
+## Update Jan 3, 2015
+
+I no longer think that a config file is required. On the server-snacks list it was recommended to use [node-foreman](https://github.com/strongloop/node-foreman) and a .env file. This then works exactly like a config file would, only it's loaded into the env vars for that particular app. No overlap.
+
 ## Summary
 
 1. If someone wants to host multiple apps on a single VPS then they may not want to rely on global environment variables in order to configure their apps.
