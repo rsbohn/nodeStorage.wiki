@@ -24,7 +24,7 @@ Amazon S3 Buckets
 
 Now that you have your AWS keys, we'll create two buckets, one private and one public.
 
-1.  Go to the [S3 Management Console](https://console.aws.amazon.com/s3/home) and click "Create Bucket". For bucket name choose the domain name you will use for the private bucket.  For example `private.example.com`. If you don't have a preference for Region just choose "US Standard" and click the button "Create".
+1.  Go to the [S3 Management Console](https://console.aws.amazon.com/s3/home) and click "Create Bucket". For bucket name choose the domain name you will use for the private bucket.  For example `private.example.com`. If you don't have a preference for Region just choose "US Standard" and click the button "Create". If you choose a different Region you have to set the environment variable `AWS_REGION` accordingly, see [Environment Variables](#environment-variables) paragraph.   
 
 2.  There should be a configuration panel for your bucket on the right side of the screen.  If there isn't, just click on the magnifying glass next to your bucket in the list on the left.
 
@@ -95,6 +95,8 @@ Now you have all the information you need to configure the environment variables
     export twitterConsumerSecret=TwitterConsumerSecret
     export AWS_ACCESS_KEY_ID=AmazonAccessKey
     export AWS_SECRET_ACCESS_KEY=AmazonSecretAccessKey
+    # Edit/enable the following line only if you select a Region other than US Standard
+    #export AWS_REGION=us-east-1 # See http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
     export s3Path=/public.example.com/
     export s3PrivatePath=/private.example.com/
     export myDomain=storage.example.com
