@@ -64,7 +64,7 @@ heroku deploy
 heroku ps:scale web=1
 ````
 
-The last command ensure that at least one instance of the app is running.
+The last command ensures that at least one instance of the app is running.
 
 You can verify your very own nodeStorage instance is deployed and running from the terminal:
 
