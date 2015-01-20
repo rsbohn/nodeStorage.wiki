@@ -1,6 +1,6 @@
 Here's a hopefully brief how to get `nodeStorage` running on [Heroku](https://www.heroku.com). It builds on the great guide [Installing Storage on a VPS](Installing Storage on a VPS). 
 
-This how to requires a basic understanding of git, shell and node.js and will get you through setting up the required services to run nodeStorage on:
+This how to requires a basic understanding of git, shell and node.js and will get you through setting up the required services to run nodeStorage with:
 
 - Amazon Web Services
 - Twitter API
