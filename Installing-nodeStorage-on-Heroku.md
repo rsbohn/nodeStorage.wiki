@@ -108,4 +108,4 @@ It's fine, if you navigate to `/stats`, i.e. in the example [http://my-nodestora
 
 Now that your very own nodeStorage is up and running it's time to move on and build some cool app that runs in the browser like [MacWrite](https://github.com/scripting/macwrite).
 
-NOTE: If you want to test your nodeStorage with the MacWrite example project just remember to change the setting for `urlTwitterServer` in the global config `var appConsts` at the beginning of `macwrite.js`.
+NOTE: If you want to test your nodeStorage with the MacWrite example project just remember to change the setting for `urlTwitterServer` in the global config `var appConsts` at the beginning of `macwrite.js` (in our example it would have been `"https://my-nodestorage.herokuapp.com/"`).
