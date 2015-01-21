@@ -27,7 +27,7 @@ Make sure to install and login with the `Heroku Toolbelt` as in [Set up](https:/
 
 NOTE: once you are done, get rid of the getting started app from [Heroku Dashboard](https://dashboard.heroku.com/apps): click on the app name in the Dashboard, got to the `Settings` tab, scroll to the bottom and click on the big red scary `Delete app...` button.
 
-Ok, now let's setup NodeRunner. 
+Ok, now let's setup nodeStorage. 
 
 First, clone the repo from github, from a terminal:
 
