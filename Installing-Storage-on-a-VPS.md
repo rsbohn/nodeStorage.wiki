@@ -131,7 +131,7 @@ Running Storage directly with nodejs is not ideal as it will stop running as soo
 
 2.  Run Storage with forever by typing `forever start storage.js` you'll see some warnings (default values are ok) and a final info line saying `Forever processing file: storage.js`. If you get the message 
 
-      /usr/bin/env: node: No such file or directory
+       /usr/bin/env: node: No such file or directory
 
   this means that the node binary is named `nodejs` where `forever` is looking for `node`. Do this:
 
