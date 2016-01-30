@@ -9,5 +9,6 @@ You'll get a new score. Key mechanic of content addressable storage.
 ## Prior Art
 - venti file system, plan 9
 - git
+- nix
 
 rsbohn 2016
